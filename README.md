@@ -99,14 +99,6 @@ Este proyecto reúne tres asignaturas. Cada una resuelve una parte del problema,
 | **Estructura de Datos** | Maneja la información **mientras se trabaja** (la jornada en curso): lista enlazada, cola, pila y recursividad, programadas a mano. | `src/estructuras/` |
 | **Base de Datos** | Guarda la información **de forma permanente** (el historial de campañas): modelo entidad-relación, tablas, restricciones, datos de prueba y consultas. | `sql/` y `src/datos/` |
 
-### Qué hace cada una, explicado con un ejemplo
-
-**Ingeniería de Software II** es el plano de una casa antes de construirla. Antes de escribir código, el equipo estudió el problema, decidió qué piezas tendría el sistema y qué haría cada una. Con esa guía se programó, y al final se comprobó con casos de prueba que el programa hace lo que el diseño decía.
-
-**Estructura de Datos** es la mesa de trabajo del capataz durante el día. Los cortes que se van anotando viven en la memoria del programa, en una lista. Como todavía no son definitivos, se pueden corregir, anular o deshacer rápidamente. Los pagos esperan en una cola, y los cambios se guardan en una pila para poder deshacerlos.
-
-**Base de Datos** es el archivo de la finca. Cuando termina el día, lo anotado se guarda en PostgreSQL y ahí queda para siempre. Además, la base de datos repite las reglas del negocio: aunque el programa tuviera un error, la base no aceptaría datos incorrectos.
-
 ### Cómo se relacionan
 
 ```
