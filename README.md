@@ -387,7 +387,7 @@ En la carpeta `documentacion/`:
 | Imagen | Diagrama |
 |---|---|
 | `diagrama_01_casos_de_uso.png` | Casos de uso del sistema: actores `Capataz`, `Veguero` y `Usuario` |
-| `diagrama_02_entidad_relacion.png` | Modelo entidad-relación |
+| `diagrama_02_entidad_relacion.png` | Diagrama entidad-relación |
 | `diagrama_03_modelo_fisico_postgresql.png` | Modelo de datos físico para PostgreSQL, del que sale el script de creación |
 | `diagrama_04_clases_gestionar_corte.png` | Diagrama de clases del caso de uso *Gestionar corte*, por capas |
 | `diagrama_05_secuencia_curso_normal.png` | Secuencia del curso normal: abrir la pestaña y elegir una acción |
