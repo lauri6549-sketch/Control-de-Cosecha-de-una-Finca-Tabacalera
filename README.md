@@ -133,7 +133,7 @@ Lo usan dos personas. Al iniciar sesión, cada una ve solo las pestañas que le 
 
 Los recolectores no usan el programa: solo quedan registrados. Las contraseñas se guardan como resumen **SHA-256**, nunca en texto plano.
 
-### 4.2 Un día de trabajo
+### 4.2 Ejemplo de un día de trabajo
 
 ```
  CAPATAZ                                                     VEGUERO
