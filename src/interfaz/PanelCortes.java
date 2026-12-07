@@ -272,7 +272,7 @@ public class PanelCortes extends JPanel {
             String descripcion = cosecha.deshacer();
             quitarSeleccion();
             refrescar();
-            Componentes.info(this, "Se deshizo el " + descripcion + ".");
+            Componentes.info(this, "Se deshizo la " + descripcion + ".");
         } catch (ServicioException ex) {
             Componentes.error(this, ex.getMessage());
         }
