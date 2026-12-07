@@ -380,7 +380,7 @@ En la carpeta `documentacion/`:
 | `Casos de prueba Gestionar Corte.docx` | Casos de prueba de caja blanca y de caja negra |
 | `diagramas/Diagramas(Sist_Control_Cosecha_Finca_Tabacalera).eapx` | Modelo de Enterprise Architect con todos los diagramas (se abre con Enterprise Architect) |
 | `diagramas/capturas/` | Las 9 imágenes de esos diagramas |
-| `capturas/` | Capturas de pantalla del programa en funcionamiento (`pantalla1.png` a `pantalla7.png`) |
+| `capturas/` | Capturas de pantalla del programa en funcionamiento del caso de uso *Gestionar corte* (`pantalla1.png` a `pantalla7.png`) |
 
 ### Diagramas (carpeta `documentacion/diagramas/capturas/`)
 
